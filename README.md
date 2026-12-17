@@ -1,4 +1,4 @@
-![Dashboard](Screenshot%202026-12-17%20201606.png)
+![Dashboard](dashboard.png)
 
 # Customer Churn Analysis
 
