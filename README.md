@@ -1,4 +1,7 @@
+![Dashboard](Screenshot%202026-12-17%20201606.png)
+
 # Customer Churn Analysis
+
 
 I did this project to understand why telecom customers are leaving.
 
